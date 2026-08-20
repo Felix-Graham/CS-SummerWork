@@ -1,4 +1,4 @@
-/*export const descriptions = [
+export const descriptions = [
   {
     id: 'd1',
     body: 'Welcome to this Flashcard WebApp',
@@ -14,12 +14,4 @@
     body: 'The stored entries are displayed in a reused div for convenience and simplicity.',
     button: 'Got it',
   }
-];*/
-
-export const descriptions = [
-  {
-    id: 'd1',
-    body: "skip",
-    button: "filler",
-  }
-]
+];

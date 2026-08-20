@@ -1,28 +1,7 @@
 import { descriptions } from "./descriptions.js";
 
 // shared flashcard data
-/*let flashcards = [
-  { question: "question 1", answer: "answer 1" },
-  { question: "question 2", answer: "answer 2" },
-  { question: "question 3", answer: "answer 3" },
-  { question: "question 4", answer: "answer 4" },
-  { question: "question 5", answer: "answer 5" },
-  { question: "question 6", answer: "answer 6" },
-  { question: "question 7", answer: "answer 7" },
-  { question: "question 8", answer: "answer 8" },
-  { question: "question 9", answer: "answer 9" },
-  { question: "question 10", answer: "answer 10" },
-  { question: "question 11", answer: "answer 11" },
-  { question: "question 12", answer: "answer 12" },
-  { question: "question 13", answer: "answer 13" },
-  { question: "question 14", answer: "answer 14" },
-  { question: "question 15", answer: "answer 15" },
-  { question: "question 16", answer: "answer 16" },
-  { question: "question 17", answer: "answer 17" },
-  { question: "question 18", answer: "answer 18" },
-  { question: "question 19", answer: "answer 19" },
-  { question: "question 20", answer: "answer 20" },
-]; */// to be editied in real time from the browser/user
+// to be editied in real time from the browser/user
 let flashcards = [];
 
 let correct = 0;
