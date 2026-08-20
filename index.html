@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" type="module"></script>
+  </head>
+  <body>
+    <div id="heading">
+      <h1>Flashcard WebApp</h1>
+    </div>
+
+    
+    <div id="descriptions_box">
+      <ul>
+        <div id="description_box_body"><p></p>Click To Start</div>
+        <div id="description_box_button"><button id="description_button">x</button></div>
+      </ul>
+    </div>
+    
+
+  <div id="home_page_options">
+    <ul>
+      <h1>Home Page</h1>
+
+
+      <div id="input_box">
+        <h2 id="flashcard-heading">Add New Flashcards</h2>
+        <button id="expand_flashcard_addition">Expand...</button>
+
+        <div id="flip-card" class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <p style="font-size: 30px; font-weight: 100;">Question</p>
+              <form>
+                <input id="questionInput" type="text" placeholder="..." autofocus autocomplete="off"></input>
+              </form>
+            </div>
+            <div class="flip-card-back">
+              <p style="font-size: 30px; font-weight: 100;">Answer</p>
+              <form>
+                <input id="answerInput" type="text" placeholder="..." autofocus autocomplete="off"></input>
+              </form>
+           </div>
+        </div>
+
+
+        <button id="export_flashcards_json">Export</button>
+        <button id="finish_flashcard_addition">Done</button>
+        
+        <div id="uploadCards">
+          <h2>Or Upload Them From JSON</h2>
+          <input type="file" accept=".json" id="fileUploadInput"></input>
+        </div>
+
+      </div> 
+
+            <!-- Post flashcards -->
+      <div id="post-flashcards" class="flashcard-container">
+        <div class="flip-card" id="flashcard-flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front" id="flashcard-answer">
+              <h3 id="flashcard-inner">Start</h3>
+            </div>
+            <div class="flip-card-back" id="flashcard-question">
+           </div>
+        </div>
+        <div id=scores>
+          <p id="scoreCorrect">Correct: 0</p>
+          <p id="scoreIncorrect">Incorrect: 0</p>
+        </div>
+      </div>
+
+    </ul>
+  </div>
+
+
+  </body>
+</html>

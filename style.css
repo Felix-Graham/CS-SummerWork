@@ -1,0 +1,301 @@
+:root {
+  --title:  #848789;
+  --body:   #939698;
+  --border: #a3a5a7;
+  --bg2:    #b3b5b6;
+  --bg1:    #c3c5c5;
+}
+
+html {
+  background-image: -webkit-linear-gradient(65deg, var(--bg1) 50%,var(--bg2) 50%);
+  min-height: 1000px;
+  font-family: 'helvetica neue';
+}
+
+h1 {
+  color: var(--title);
+  font-family: 'Consolas';
+  font-size: 60px;
+  font-weight: 100;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+#heading {
+  background: white;
+  border-radius: 3px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+  display: flex;
+  align-items: center;
+  justify-content: top;
+}
+
+
+#descriptions_box {
+  font-family: 'Courier';
+  font-size: 25px;
+  font-weight: 300;
+  text-align: center;
+
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 20%;
+  padding: 20px;
+
+  button {
+    font-family: 'Courier';
+    font-size: 20px;
+    font-weight: 100;
+    text-align: center;
+    
+    box-shadow: 0 0px 0px rgba(0, 0, 0, 0);
+
+    background: #ffffff;
+    border-radius: 0px;
+    border-color: #ffffff;
+    color: var(--body);
+    padding: 10px;
+  }
+
+  button:hover {
+    background: var(--border);
+    color: #ffffff;
+  }
+}
+
+#home_page_options {
+  height: 1000px;
+  overflow: auto;
+  visibility: hidden;
+  font-family: 'Courier';
+  font-size: 25px;
+  font-weight: 300;
+  text-align: center;
+
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 20%;
+  padding: 20px;
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h2 {
+    color: var(--title);
+    font-family: 'Consolas';
+    font-size: 40px;
+    font-weight: 100;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  p {
+    /*color: #000000;*/
+    font-family: 'Courier';
+    font-size: 20px;
+    font-weight: 100;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+
+  }
+
+  #input_box {
+    visibility: hidden;
+    
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  
+    /*justify-content: center;*/
+
+    #flashcard_addition_form {
+      visibility: hidden;
+    }
+
+    #uploadCards {
+      background-color: #ffffff;
+      font-family: 'Courier';
+      font-size: 20px;
+      font-weight: 100;
+      text-align: center;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      input {
+        font-family: 'Courier';
+        font-size: 20px;
+        font-weight: 100;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+      }
+      button {
+        font-family: 'Courier';
+        font-size: 20px;
+        font-weight: 100;
+        text-align: center;
+        
+        box-shadow: 0 0px 0px rgba(0, 0, 0, 0);
+
+        background: #ffffff;
+        border-radius: 0px;
+        border-color: #ffffff;
+        color: var(--body);
+        padding: 10px;
+      }
+
+      button:hover {
+        background: var(--bg1);
+        border-color: var(--bg1);
+        color: #ffffff;
+      }
+    }
+
+    input {
+      font-family: 'Courier';
+      font-size: 20px;
+      font-weight: 100;
+      text-align: center;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+
+  }
+
+  #scores {
+    background-image: -webkit-linear-gradient(65deg, var(--bg1) 50%,var(--bg2) 50%);
+    color: var(--title);
+    font-family: 'Consolas';
+    border-radius: 5px;
+    border: 3px solid #f1f1f1;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-size: 40px;
+    font-weight: 100;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  /* Flip Card Card Addition */
+  #flip-card {
+    visibility: hidden;
+  }
+
+  .flip-card {
+    background-color: transparent;
+    width: 300px;
+    height: 200px; 
+    border: 1px solid #f1f1f1;
+    perspective: 1000px;
+  }
+
+  .flashcard-container {
+    visibility: hidden;
+  }
+
+  .flashcard-container.visible {
+    visibility: visible;
+  }
+
+  .flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    font-size: 45px;
+  }
+
+
+  .flip-card.is-flipped .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+
+  .flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    background: #ffffff;
+    color: var(--body);
+    border-radius: 5px;
+    border-color: var(--border);
+    font-family: 'Courier';
+    font-size: 40px;
+    text-size-adjust: auto;
+    font-weight: 100;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    form {
+      background: var(--bg1);
+      input {
+        background: var(--bg2);
+        border: none;
+      }
+    }
+  }
+
+  .flip-card-front {
+    z-index: 2;
+    transform: rotateY(0deg);
+  }
+
+  .flip-card-back {
+    transform: rotateY(180deg);
+    z-index: 1;
+  }
+
+}
+
+
+}
+
+  button {
+    font-family: 'Courier';
+    font-size: 20px;
+    font-weight: 100;
+    text-align: center;
+    
+    box-shadow: 0 0px 0px rgba(0, 0, 0, 0);
+
+    background: #ffffff;
+    border-radius: 0px;
+    border-color: #ffffff;
+    color: var(--body);
+    padding: 10px;
+  }
+
+  button:hover {
+    background: var(--bg1);
+    border-color: var(--bg1);
+    color: #ffffff;
+  }
+}
+
+
